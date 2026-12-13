@@ -1,15 +1,15 @@
 cask "gitlane" do
-  version "1.3.0"
+  version "1.3.1"
 
   on_arm do
-    sha256 "cc4b3a970242984a8bba26861b0d518a9dfa44b341a3dfc4e191e0a42fa4a280"
-    url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874743472",
+    sha256 "41c06e75b910c9ad4fccb3fb080e56555e348fbe9112bd0edf3b4a8165d7c5ab"
+    url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874921703",
         header: "Accept: application/octet-stream"
   end
 
   on_intel do
-    sha256 "26b783993b1a62a26dfbfe1b6d5f2cd8dfacd8a8465255bfd1c3e00f5252f7c2"
-    url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874743468",
+    sha256 "bcd2ca7787cfdda22f0a6931d340b5b9c7404cbec817687228fe09a1b631b9d0"
+    url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874921709",
         header: "Accept: application/octet-stream"
   end
 

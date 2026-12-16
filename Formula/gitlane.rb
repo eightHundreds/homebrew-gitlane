@@ -1,30 +1,30 @@
 class Gitlane < Formula
   desc "Local web UI for a git commit graph with colored lanes and Monaco diffs"
   homepage "https://github.com/eightHundreds/gitlane"
-  version "1.3.1"
+  version "1.3.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874921703",
+      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/883758864",
           header: "Accept: application/octet-stream"
-      sha256 "41c06e75b910c9ad4fccb3fb080e56555e348fbe9112bd0edf3b4a8165d7c5ab"
+      sha256 "31691afb06bbf19106648c766a490fbcdf226992d9e8e148dbdf87f1c34d73ba"
     else
-      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874921709",
+      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/883758875",
           header: "Accept: application/octet-stream"
-      sha256 "bcd2ca7787cfdda22f0a6931d340b5b9c7404cbec817687228fe09a1b631b9d0"
+      sha256 "a876706dbebb437dc1497ee70e390531b8d1323d0a4e18d945d378393fe536b9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874921697",
+      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/883758867",
           header: "Accept: application/octet-stream"
-      sha256 "b72ca28e9eefc5d10d241e746357ca20a8582b8801d0220a7ab0e108e9e81a3d"
+      sha256 "84527db06b06025bdfe8a6134fb28534989a315a2b14c416b7cd6748160ce1c3"
     else
-      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/874921698",
+      url "https://api.github.com/repos/eightHundreds/gitlane/releases/assets/883758861",
           header: "Accept: application/octet-stream"
-      sha256 "8fcaf8428aedb5c7521790b4e4a33d2200ca4653fcbf466138702d88a9245eae"
+      sha256 "b807582ad56022debed75d6314ddfc761d9cdbb003f91f04215fe55c08bb0c59"
     end
   end
 

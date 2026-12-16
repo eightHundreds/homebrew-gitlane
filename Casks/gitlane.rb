@@ -17,7 +17,7 @@ cask "gitlane" do
   desc "Local web UI for a git commit graph"
   homepage "https://github.com/eightHundreds/gitlane"
 
-  preflight do
+  preflight_steps do
     source = "#{staged_path}/gitlane-#{version}-darwin-#{Hardware::CPU.arm? ? "arm64" : "amd64"}"
     target = "#{staged_path}/clean"
     FileUtils.cp_r(source, target)

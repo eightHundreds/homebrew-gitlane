@@ -18,11 +18,8 @@ cask "gitlane" do
   homepage "https://github.com/eightHundreds/gitlane"
 
   preflight_steps do
-    source = "#{staged_path}/gitlane-#{version}-darwin-#{Hardware::CPU.arm? ? "arm64" : "amd64"}"
-    target = "#{staged_path}/clean"
-    FileUtils.cp_r(source, target)
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", target]
+    move "gitlane-#{version}-darwin-*", "clean", source_glob: true
+    run "/usr/bin/xattr", args: ["-cr", "{{staged_path}}/clean"]
   end
 
   binary "#{staged_path}/clean/bin/gitlane", target: "gitlane"
